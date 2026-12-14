@@ -44,52 +44,33 @@ nav ul a:hover{color:#E9B97F}
 </style>
 <nav aria-label="Navigazione principale"><div class="wrap">
  <a class="marchio" href="#inizio">Maso Slaghenaufi</a>
- <ul><li><a href="#maso">Il maso</a></li><li><a href="#case">Le case</a></li><li><a href="#dintorni">Distanze</a></li><li><a href="#slaghenaufi">Slaghenaufi</a></li><li><a href="#altopiano">L'altopiano</a></li><li><a href="#contatti">Contatti</a></li></ul>
+ <ul><li><a href="#maso">Il maso</a></li><li><a href="#case">Le case</a></li><li><a href="#borgo">Foto</a></li><li><a href="#dintorni">Distanze</a></li><li><a href="#slaghenaufi">Slaghenaufi</a></li><li><a href="#altopiano">L'altopiano</a></li><li><a href="#contatti">Contatti</a></li></ul>
 </div></nav>
 
 <style>
-.hero{background:var(--abete);color:#F3EFE6;padding-top:clamp(36px,5vw,64px);padding-bottom:0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
-.hero .t{padding-bottom:clamp(40px,6vw,88px)}
-.hero h1{font-size:clamp(44px,6vw,84px);font-weight:800;margin-bottom:16px}
-.hero .dove{font:600 clamp(19px,2vw,24px)/1.3 Archivo,Arial,sans-serif;color:#E9B97F;margin-bottom:18px}
-.hero .intro{font-size:19px;max-width:32em;color:#DCE5DF}
-.hero .pulsanti{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.hero svg{width:100%;height:auto;display:block}
+.hero{position:relative;color:#fff;min-height:min(88vh,760px);display:flex;align-items:flex-start;padding:0;overflow:hidden;background:#24303a}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,22,30,.72) 0%,rgba(12,22,30,.45) 38%,rgba(12,22,30,0) 62%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding:clamp(36px,6vw,80px) max(5vw,18px) 0}
+.hero h1{font-size:clamp(44px,7vw,96px);font-weight:800;margin-bottom:12px;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero .dove{font:600 clamp(19px,2vw,24px)/1.3 Archivo,Arial,sans-serif;color:#F3D7AE;margin-bottom:14px}
+.hero .intro{font-size:19px;max-width:32em;color:#EEF2F4}
+.hero .pulsanti{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .numeri{background:var(--pietra)}
 .numeri .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:26px max(5vw,18px)}
 .numeri b{display:block;font:800 clamp(26px,3.2vw,38px)/1.05 Archivo,Arial,sans-serif;color:var(--larice)}
 .numeri span{font-size:15px;color:var(--soft)}
-@media (max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .t{padding-bottom:0}.numeri .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.numeri .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<header class="band hero" id="inizio"><div class="wrap">
- <div class="t">
+<header class="hero" id="inizio">
+ <img src="img/hero-nuvole.jpg" alt="Le case di Slaghenaufi sotto la neve, con il mare di nuvole e le montagne sullo sfondo" width="2200" height="1650" fetchpriority="high">
+ <div class="wrap">
   <h1>Maso Slaghenaufi</h1>
-  <p class="dove">Case in affitto sull'Altopiano di Lavarone<br>annuale, stagionale, mensile</p>
+  <p class="dove">Case in affitto sull'Altopiano di Lavarone · annuale, stagionale, mensile</p>
   <p class="intro">Il luogo è un incanto, al limitare del bosco, un'oasi di pace in armonia con la natura.</p>
   <div class="pulsanti"><a class="btn rosso" href="#contatti">Verifica disponibilità</a><a class="btn chiaro" href="#case">Le case</a></div>
  </div>
- <svg viewBox="0 0 720 470" role="img" aria-label="Illustrazione: il maso con il tetto spiovente al limitare del bosco di abeti, di fronte la montagna con le piste innevate, un capriolo sul prato al tramonto">
-  <defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B4A5C"/><stop offset=".6" stop-color="#C9805A"/><stop offset="1" stop-color="#EDB27A"/></linearGradient></defs>
-  <rect width="720" height="470" fill="url(#cielo)"/>
-  <circle cx="560" cy="250" r="46" fill="#F6D9A8"/>
-  <path d="M0 300 L120 170 L230 250 L360 120 L500 230 L610 160 L720 230 V470 H0Z" fill="#5E7A86"/>
-  <path d="M360 120 L330 160 L352 158 L340 200 L372 196 L390 240 L410 232 L380 150Z" fill="#F4F1EA" opacity=".9"/>
-  <path d="M610 160 L590 190 L612 186 L604 226 L630 214 L648 200Z" fill="#F4F1EA" opacity=".85"/>
-  <path d="M0 340 Q180 280 360 320 T720 310 V470 H0Z" fill="#3D6655"/>
-  <path d="M0 380 Q200 340 420 372 T720 360 V470 H0Z" fill="#7FA06A"/>
-  <g fill="#173226"><path d="M18 400 l26-96 26 96z"/><path d="M52 404 l30-118 30 118z"/><path d="M98 402 l24-86 24 86z"/><path d="M128 406 l30-110 30 110z"/><path d="M170 404 l22-80 22 80z"/></g>
-  <g>
-   <rect x="236" y="300" width="230" height="110" fill="#E9E2D3"/><rect x="236" y="300" width="230" height="44" fill="#8A5A2E"/>
-   <path d="M216 306 L351 222 L486 306Z" fill="#4A3426"/><path d="M240 302 L351 234 L462 302Z" fill="#9C6838"/>
-   <rect x="336" y="262" width="30" height="26" fill="#F6D9A8"/>
-   <g fill="#F6D9A8"><rect x="258" y="356" width="28" height="30"/><rect x="306" y="356" width="28" height="30"/><rect x="372" y="356" width="28" height="30"/><rect x="420" y="356" width="28" height="30"/></g>
-   <g fill="#C7362B"><rect x="256" y="388" width="32" height="8" rx="3"/><rect x="304" y="388" width="32" height="8" rx="3"/><rect x="370" y="388" width="32" height="8" rx="3"/><rect x="418" y="388" width="32" height="8" rx="3"/></g>
-   <rect x="250" y="314" width="200" height="6" fill="#5C3B20"/>
-  </g>
-  <path fill="#6B4A2E" d="M560 420 q18-14 40-6 l6-16 4 3-3 16 q6 6 2 18 l-4 0 0-10 -30 2 -2 10 -4 0 0-12 q-8-2-9-5z"/>
- </svg>
-</div></header>
+</header>
 <div class="numeri"><div class="wrap">
  <div><b>4</b><span>abitazioni nel vecchio maso</span></div>
  <div><b>1200 m</b><span>di altitudine, finestre a sud</span></div>
@@ -159,16 +140,31 @@ nav ul a:hover{color:#E9B97F}
 </div></section>
 
 <style>
-.striscia{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:6px;background:var(--abete)}
-.striscia img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-@media (max-width:700px){.striscia{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.borgo{background:var(--abete);color:#E7EEE9;padding-bottom:clamp(40px,5vw,72px)}
+.borgo h2{color:#fff}
+.borgo .lead{max-width:44em;margin:14px 0 28px}
+.mosaico{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(140px,18vw,240px);gap:8px}
+.mosaico figure{margin:0;position:relative;overflow:hidden;border-radius:6px}
+.mosaico img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaico figcaption{position:absolute;left:10px;bottom:8px;background:rgba(0,0,0,.5);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px}
+.mosaico .g{grid-column:span 2;grid-row:span 2}.mosaico .v{grid-row:span 2}
+@media (max-width:700px){.mosaico{grid-template-columns:repeat(2,minmax(0,1fr))}.mosaico .g{grid-column:span 2}}
 </style>
-<div class="striscia">
- <img src="img/slaghenaufi-estate.jpg" alt="Le case di Slaghenaufi d'estate" loading="lazy">
- <img src="img/slaghenaufi-inverno.jpg" alt="Slaghenaufi sotto la neve" loading="lazy">
- <img src="img/sentiero-bosco.jpg" alt="Un sentiero nel bosco vicino al maso" loading="lazy">
- <img src="img/slaghenaufi-borgo.jpg" alt="Il borgo di Slaghenaufi visto dall'alto" loading="lazy">
-</div>
+<section class="band borgo" id="borgo"><div class="wrap">
+ <h2>Slaghenaufi in ogni stagione</h2>
+ <p class="lead">Il borgo visto dal maso e dai prati intorno, d'inverno e d'estate.</p>
+ <div class="mosaico">
+  <figure class="g"><img src="img/tramonto-inverno.jpg" alt="Tramonto infuocato sopra le case innevate di Slaghenaufi" loading="lazy"><figcaption>Tramonto d'inverno</figcaption></figure>
+  <figure><img src="img/montagne-tramonto.jpg" alt="Montagne innevate illuminate dal sole al tramonto sopra il borgo" loading="lazy"><figcaption>Le montagne al tramonto</figcaption></figure>
+  <figure><img src="img/prati-estate.jpg" alt="Prati verdi con mucche al pascolo e il bosco, d'estate" loading="lazy"><figcaption>I prati d'estate</figcaption></figure>
+  <figure><img src="img/maso-neve.jpg" alt="Il maso con le facciate colorate sotto la neve, davanti al bosco di abeti" loading="lazy"><figcaption>Il maso sotto la neve</figcaption></figure>
+  <figure class="v"><img src="img/borgo-vicolo.jpg" alt="Vicolo del borgo tra le case colorate e la neve alta" loading="lazy"><figcaption>Tra le case del borgo</figcaption></figure>
+  <figure><img src="img/fontana.jpg" alt="Fontana in pietra tra i fiori, con il prato e il bosco d'estate" loading="lazy"><figcaption>La fontana in estate</figcaption></figure>
+  <figure class="g"><img src="img/borgo-drone-2.jpg" alt="Slaghenaufi dall'alto, con la strada che sale tra i prati innevati e il bosco" loading="lazy"><figcaption>Il borgo dall'alto</figcaption></figure>
+  <figure><img src="img/maso-sera.jpg" alt="Il maso illuminato di sera nella neve" loading="lazy"><figcaption>Sera d'inverno</figcaption></figure>
+  <figure><img src="img/borgo-drone-1.jpg" alt="Veduta aerea del borgo tra i boschi innevati" loading="lazy"><figcaption>Tra i boschi</figcaption></figure>
+ </div>
+</div></section>
 
 <style>
 .dint .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
