@@ -1,6 +1,0 @@
-<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>.</title>
-<script>
-(async()=>{const q=new URLSearchParams(location.search).get('f')||'';
-for(const n of q.split(',').filter(Boolean)){const b=await (await fetch('/img/'+n)).arrayBuffer();parent.postMessage({maso:1,name:n,buf:b},'*',[b]);}
-parent.postMessage({maso:1,done:1},'*');})();
-</script>
