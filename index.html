@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maso Slaghenaufi · Lavarone</title>
+<meta name="claude:search" content="Sito di case in affitto annuale, stagionale e mensile in un vecchio maso ristrutturato sull'Altopiano di Lavarone, in Trentino. Presenta quattro abitazioni con composizione e dotazioni, le distanze dai servizi, la frazione e l'altopiano, e un modulo per chiedere disponibilità e preventivo. Illustrazione di montagna con il maso al margine del bosco, colori abete e legno.">
+<meta name="description" content="Maso Slaghenaufi, Lavarone (TN): quattro case in affitto annuale, stagionale e mensile in un vecchio maso ristrutturato a 1200 metri, al limitare del bosco e a 500 metri dalle piste.">
+<meta property="og:title" content="Maso Slaghenaufi · Case in affitto a Lavarone">
+<meta property="og:description" content="Quattro case in affitto annuale, stagionale e mensile in un vecchio maso ristrutturato a 1200 metri, al limitare del bosco.">
+<meta property="og:image" content="https://masoslaghenaufi.it/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:Archivo;font-weight:600;font-display:swap;src:url(fonts/archivo-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Archivo;font-weight:800;font-display:swap;src:url(fonts/archivo-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:700;font-display:swap;src:url(fonts/source-sans-3-latin-700-normal.woff2) format("woff2")}
+/* IDEA: il maso al limitare del bosco, con le piste di fronte e il tramonto dietro il Becco di Filadonna. Abete, legno di larice, neve, rosso geranio. */
+:root{color-scheme:light dark;--abete:#1E3B30;--bosco:#2E5A47;--larice:#B9773A;--neve:light-dark(#FBFAF7,#14201B);--pietra:light-dark(#ECE7DE,#1B2A23);--ink:light-dark(#22302A,#E8EEEA);--soft:light-dark(#56635C,#AFBDB5);--geranio:#C7362B;--carta:light-dark(#FFFFFF,#1F302A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--neve);color:var(--ink);font:17px/1.6 'Source Sans 3',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Arial,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,50px);font-weight:800}h3{font-size:25px;font-weight:800}
+p{margin:0 0 14px}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--larice);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}.band{padding:clamp(52px,7vw,100px) max(5vw,18px)}.testo{max-width:40em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.rosso{background:var(--geranio);color:#fff}.btn.chiaro{border:2px solid currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--abete);color:#F3EFE6}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;padding:12px max(5vw,18px);flex-wrap:wrap}
+nav .marchio{font:800 19px/1 Archivo,Arial,sans-serif;text-decoration:none}
+nav ul{display:flex;gap:4px 22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0;display:inline-block}
+nav ul a:hover{color:#E9B97F}
+</style>
+<nav aria-label="Navigazione principale"><div class="wrap">
+ <a class="marchio" href="#inizio">Maso Slaghenaufi</a>
+ <ul><li><a href="#maso">Il maso</a></li><li><a href="#case">Le case</a></li><li><a href="#dintorni">Distanze</a></li><li><a href="#slaghenaufi">Slaghenaufi</a></li><li><a href="#altopiano">L'altopiano</a></li><li><a href="#contatti">Contatti</a></li></ul>
+</div></nav>
+
+<style>
+.hero{background:var(--abete);color:#F3EFE6;padding-top:clamp(36px,5vw,64px);padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero .t{padding-bottom:clamp(40px,6vw,88px)}
+.hero h1{font-size:clamp(44px,6vw,84px);font-weight:800;margin-bottom:16px}
+.hero .dove{font:600 clamp(19px,2vw,24px)/1.3 Archivo,Arial,sans-serif;color:#E9B97F;margin-bottom:18px}
+.hero .intro{font-size:19px;max-width:32em;color:#DCE5DF}
+.hero .pulsanti{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero svg{width:100%;height:auto;display:block}
+.numeri{background:var(--pietra)}
+.numeri .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:26px max(5vw,18px)}
+.numeri b{display:block;font:800 clamp(26px,3.2vw,38px)/1.05 Archivo,Arial,sans-serif;color:var(--larice)}
+.numeri span{font-size:15px;color:var(--soft)}
+@media (max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .t{padding-bottom:0}.numeri .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band hero" id="inizio"><div class="wrap">
+ <div class="t">
+  <h1>Maso Slaghenaufi</h1>
+  <p class="dove">Case in affitto sull'Altopiano di Lavarone<br>annuale, stagionale, mensile</p>
+  <p class="intro">Il luogo è un incanto, al limitare del bosco, un'oasi di pace in armonia con la natura.</p>
+  <div class="pulsanti"><a class="btn rosso" href="#contatti">Verifica disponibilità</a><a class="btn chiaro" href="#case">Le case</a></div>
+ </div>
+ <svg viewBox="0 0 720 470" role="img" aria-label="Illustrazione: il maso con il tetto spiovente al limitare del bosco di abeti, di fronte la montagna con le piste innevate, un capriolo sul prato al tramonto">
+  <defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B4A5C"/><stop offset=".6" stop-color="#C9805A"/><stop offset="1" stop-color="#EDB27A"/></linearGradient></defs>
+  <rect width="720" height="470" fill="url(#cielo)"/>
+  <circle cx="560" cy="250" r="46" fill="#F6D9A8"/>
+  <path d="M0 300 L120 170 L230 250 L360 120 L500 230 L610 160 L720 230 V470 H0Z" fill="#5E7A86"/>
+  <path d="M360 120 L330 160 L352 158 L340 200 L372 196 L390 240 L410 232 L380 150Z" fill="#F4F1EA" opacity=".9"/>
+  <path d="M610 160 L590 190 L612 186 L604 226 L630 214 L648 200Z" fill="#F4F1EA" opacity=".85"/>
+  <path d="M0 340 Q180 280 360 320 T720 310 V470 H0Z" fill="#3D6655"/>
+  <path d="M0 380 Q200 340 420 372 T720 360 V470 H0Z" fill="#7FA06A"/>
+  <g fill="#173226"><path d="M18 400 l26-96 26 96z"/><path d="M52 404 l30-118 30 118z"/><path d="M98 402 l24-86 24 86z"/><path d="M128 406 l30-110 30 110z"/><path d="M170 404 l22-80 22 80z"/></g>
+  <g>
+   <rect x="236" y="300" width="230" height="110" fill="#E9E2D3"/><rect x="236" y="300" width="230" height="44" fill="#8A5A2E"/>
+   <path d="M216 306 L351 222 L486 306Z" fill="#4A3426"/><path d="M240 302 L351 234 L462 302Z" fill="#9C6838"/>
+   <rect x="336" y="262" width="30" height="26" fill="#F6D9A8"/>
+   <g fill="#F6D9A8"><rect x="258" y="356" width="28" height="30"/><rect x="306" y="356" width="28" height="30"/><rect x="372" y="356" width="28" height="30"/><rect x="420" y="356" width="28" height="30"/></g>
+   <g fill="#C7362B"><rect x="256" y="388" width="32" height="8" rx="3"/><rect x="304" y="388" width="32" height="8" rx="3"/><rect x="370" y="388" width="32" height="8" rx="3"/><rect x="418" y="388" width="32" height="8" rx="3"/></g>
+   <rect x="250" y="314" width="200" height="6" fill="#5C3B20"/>
+  </g>
+  <path fill="#6B4A2E" d="M560 420 q18-14 40-6 l6-16 4 3-3 16 q6 6 2 18 l-4 0 0-10 -30 2 -2 10 -4 0 0-12 q-8-2-9-5z"/>
+ </svg>
+</div></header>
+<div class="numeri"><div class="wrap">
+ <div><b>4</b><span>abitazioni nel vecchio maso</span></div>
+ <div><b>1200 m</b><span>di altitudine, finestre a sud</span></div>
+ <div><b>500 m</b><span>dalla partenza della pista e dal supermercato</span></div>
+ <div><b>Tutto l'anno</b><span>affitto annuale, stagionale o mensile</span></div>
+</div></div>
+
+<style>
+.maso .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:start}
+.maso blockquote{margin:0;background:var(--abete);color:#EDE6D8;padding:clamp(24px,3vw,40px);border-radius:8px;font:600 clamp(21px,2.2vw,27px)/1.35 Archivo,Arial,sans-serif}
+.maso blockquote p:last-child{margin:18px 0 0;font:700 15px 'Source Sans 3',Arial,sans-serif;color:#E9B97F}
+.ph{width:100%;height:auto;display:block;border-radius:8px;object-fit:cover}
+.foto{aspect-ratio:4/3;background:repeating-linear-gradient(135deg,var(--pietra) 0 14px,transparent 14px 28px),var(--pietra);display:flex;align-items:center;justify-content:center;color:var(--soft);font-size:14px;text-align:center;padding:12px;border-radius:8px}
+@media (max-width:820px){.maso .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band maso" id="maso"><div class="wrap">
+ <div class="testo">
+  <h2 style="margin-bottom:22px">Il vecchio maso</h2>
+  <p>Per molti la montagna è la meta migliore, soprattutto per tutti coloro che amano l'aria fresca e i meravigliosi paesaggi che offre, ma anche per quelli che praticano sport come lo sci, l'escursionismo e la mountain bike.</p>
+  <p>Le case sono collocate nel vecchio maso Slaghenaufi, uno dei più antichi e caratteristici borghi dell'Altopiano di Lavarone. Le abitazioni sono state ricavate ristrutturando un antico maso e conservandone i tratti più significativi.</p>
+  <p>Le diverse soluzioni abitative sono tutte arredate in maniera particolarmente curata: le zone giorno, le camere da letto e i bagni sono caratterizzati da atmosfere piacevolmente suggestive, che contribuiscono a far sentire l'ospite a casa. Una casa di sogno.</p>
+  <p>Dalle finestre delle camere, che si affacciano a sud, la vista spazia lontano, fino a oltre San Sebastiano e la pista della Martinella, mentre si vede a pochi metri la pista dei Bertoldi, innevata d'inverno, e il verde del prato d'estate, dove all'imbrunire si lascia ammirare una famigliola di caprioli, mentre il sole scende a nascondersi dietro il Becco di Filadonna.</p>
+  <p>Siamo a 500 metri dal supermercato, dalla partenza della pista, dal bar, dalla pasticceria. Siamo anche nel silenzio, con i suoni del bosco, il vento che scivola tra le croci del cimitero, con il ciclo dei giorni, dei mesi, delle stagioni e degli anni.</p>
+ </div>
+ <div style="display:grid;gap:22px">
+  <img class="ph" src="img/maso-facciata.jpg" alt="La facciata del vecchio maso Slaghenaufi con i balconi in legno" width="678" height="871">
+  <blockquote><p>Qui tutto rimane certo, immobile, immortale e nello stesso tempo pieno di nuova vita che qui attinge per il presente e per il futuro.</p><p>Buon soggiorno</p></blockquote>
+ </div>
+</div></section>
+
+<style>
+.case{background:var(--pietra)}
+.case .lead{max-width:44em;margin:16px 0 36px}
+.griglia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.casa{background:var(--carta);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 36px -26px rgba(30,59,48,.7)}
+.casa .foto{border-radius:0;aspect-ratio:16/9}
+.gal{position:relative;background:#111}
+.gal .sc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal .sc::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;margin:0;scroll-snap-align:start;aspect-ratio:4/3;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:12px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px}
+.gal button{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#1E3B30;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.gal .prev{left:10px}.gal .next{right:10px}
+.gal .n{position:absolute;right:12px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px}
+.casa .corpo{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.casa .tipo{color:var(--larice);font-weight:700;font-size:15px;margin-bottom:4px}
+.casa h3{margin-bottom:6px}
+.casa .cin{font-size:13px;color:var(--soft);margin-bottom:16px}
+.dati{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.dati div{border-top:3px solid var(--bosco);padding-top:6px}
+.dati b{display:block;font:800 22px/1.1 Archivo,Arial,sans-serif}
+.dati span{font-size:14px;color:var(--soft)}
+.casa details{border-top:1px solid var(--pietra);padding-top:4px}
+.casa details+details{margin-top:4px}
+.casa summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.casa ul{margin:0 0 12px;padding-left:20px;columns:2;column-gap:24px;font-size:15px}
+.casa li{break-inside:avoid}
+.casa .chiedi{margin-top:auto;padding-top:14px;align-self:flex-start;color:var(--geranio);font-weight:700}
+@media (max-width:820px){.griglia{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.casa ul{columns:1}}
+</style>
+<section class="band case" id="case"><div class="wrap">
+ <h2>Le case</h2>
+ <p class="lead">Questa abitazione è parte del vecchio maso, uno dei più antichi del paese, completamente ristrutturata con amore e passione, arredata con ricerca e gusto, realizzando una impareggiabile fusione tra elementi tradizionali e confort moderno. Vale per tutte e quattro le case, che si affittano in tutte le stagioni con contratto annuale, stagionale o mensile.</p>
+ <div class="griglia" id="elenco"></div>
+</div></section>
+
+<style>
+.striscia{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:6px;background:var(--abete)}
+.striscia img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+@media (max-width:700px){.striscia{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="striscia">
+ <img src="img/slaghenaufi-estate.jpg" alt="Le case di Slaghenaufi d'estate" loading="lazy">
+ <img src="img/slaghenaufi-inverno.jpg" alt="Slaghenaufi sotto la neve" loading="lazy">
+ <img src="img/sentiero-bosco.jpg" alt="Un sentiero nel bosco vicino al maso" loading="lazy">
+ <img src="img/slaghenaufi-borgo.jpg" alt="Il borgo di Slaghenaufi visto dall'alto" loading="lazy">
+</div>
+
+<style>
+.dint .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.dint h3{font-size:21px;margin-bottom:16px}
+.riga{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:10px;align-items:center;margin-bottom:10px;font-size:16px}
+.barra{height:28px;background:var(--pietra);border-radius:4px;position:relative}
+.barra i{position:absolute;inset:0 auto 0 0;background:var(--bosco);border-radius:4px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-style:normal;font-weight:700;font-size:14px;white-space:nowrap}
+.barra.lungo i{background:var(--larice)}
+.attivita{display:flex;flex-wrap:wrap;gap:8px}
+.attivita span{background:var(--pietra);padding:6px 12px;border-radius:999px;font-size:15px}
+.dint h2{grid-column:1/-1}
+@media (max-width:900px){.dint .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dint" id="dintorni"><div class="wrap">
+ <h2>Distanze e dintorni</h2>
+ <div><h3>Dai servizi essenziali</h3><div id="servizi"></div></div>
+ <div><h3>Luoghi di interesse</h3><div id="luoghi"></div></div>
+ <div><h3>Siamo a</h3><div id="citta"></div></div>
+ <div style="grid-column:1/-1"><h3>Nei paraggi</h3><div class="attivita" id="sport"></div></div>
+</div></section>
+
+<style>
+.slag{background:var(--abete);color:#E7EEE9}
+.slag h2{color:#fff}
+.slag .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.slag .elisa{border-left:6px solid var(--geranio);padding-left:18px;margin:22px 0}
+@media (max-width:820px){.slag .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band slag" id="slaghenaufi"><div class="wrap">
+ <div>
+  <h2 style="margin-bottom:22px">Slaghenaufi</h2>
+  <p>Slaghenaufi si trova a circa 1200 metri di altitudine ed è una caratteristica frazione del Comune di Lavarone sul limitare del bosco, a pochi metri dall'omonimo cimitero di guerra. La frazione è completamente circondata dalla quiete dei boschi e dei pascoli alpini, ma allo stesso tempo si trova a poche centinaia di metri da tutti i servizi principali di Lavarone.</p>
+  <p>Gli impianti sciistici sono raggiungibili direttamente a piedi oppure con gli sci, avendo le piste a pochi metri.</p>
+  <p>Da Slaghenaufi partono decine di sentieri che conducono a luoghi affascinanti e tutti da scoprire. I boschi e i prati intorno a Slaghenaufi offrono spesso anche delle piacevoli sorprese.</p>
+  <img class="ph" src="img/chiesetta.jpg" alt="La chiesetta in legno del cimitero di guerra di Slaghenaufi sotto la neve" style="margin-top:18px;max-width:420px" loading="lazy">
+ </div>
+ <div class="testo">
+  <h3 style="color:#fff;margin-bottom:16px">Il cimitero di guerra</h3>
+  <p>Il cimitero di guerra di Slaghenaufi è collocato sopra una piccola altura e posa su diversi gradoni naturali: è l'unico, fra tutti i cimiteri di guerra, a esporre sulle caratteristiche croci in legno i nomi dei caduti ivi sepolti, per la precisione 748. Su ogni croce, accanto al nome del caduto, sono riportate le date di nascita e di morte.</p>
+  <p>Leggere le date di morte permette di ripercorrere le grandi battaglie della Prima guerra mondiale: i soldati qui sepolti trovarono la morte non solo nella Strafexpedition del 1916 e nelle operazioni militari svoltesi in questo tratto di fronte, ma anche nelle grandi offensive dell'ultimo anno di guerra, quando la "zona calda" si era allontanata dagli Altopiani di Folgaria e Lavarone.</p>
+  <p class="elisa">Scorrendo le varie croci si trova anche l'unico nome italiano di donna, Elisa Franceschini, infermiera morta nel 1918 all'età di vent'anni.</p>
+  <p>Il cimitero sorse in tempo di guerra nelle vicinanze del grande ospedale militare che qui era gestito dall'Ordine militare dei Cavalieri di Malta: le salme furono depositate con rito funebre officiato da un cappellano militare nella piccola chiesetta in legno, innalzata fin dalle prime settimane di guerra. La chiesetta, unica testimonianza rimastaci dell'antico ospedale militare, è stata restaurata una prima volta nel 1954 e una seconda nel 1992.</p>
+ </div>
+</div></section>
+
+<style>
+.alto .wrap>.testo{margin:20px 0 40px}
+.blocchi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.blocchi article{background:var(--carta);border-top:8px solid var(--larice);padding:24px 24px 14px;border-radius:0 0 8px 8px;box-shadow:0 14px 36px -26px rgba(30,59,48,.7)}
+.blocchi article:nth-child(2){border-color:#7FA06A}.blocchi article:nth-child(3){border-color:#5E7A86}
+.blocchi h3{font-size:22px;margin-bottom:12px}
+.blocchi p{font-size:16px}
+@media (max-width:900px){.blocchi{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alto" id="altopiano"><div class="wrap">
+ <h2>L'Altopiano di Lavarone</h2>
+ <div class="testo">
+  <p>Il comune di Lavarone è situato sull'omonimo altopiano, a circa 1.200 metri di altitudine, ed è capoluogo della Magnifica Comunità degli Altipiani cimbri. Confina con Caldonazzo, Folgaria e Luserna e a sud con la provincia di Vicenza. È un comune sparso, composto da 19 frazioni.</p>
+  <p>Nel territorio comunale c'è un piccolo lago attorno al quale Sigmund Freud andava spesso a passeggio nelle vacanze trascorse a Lavarone nel 1904, 1906, 1907 e 1923. D'estate è balneabile e d'inverno si pratica il pattinaggio su ghiaccio.</p>
+ </div>
+ <div class="blocchi">
+  <article><h3>La storia</h3>
+   <img class="ph" src="img/cartolina-storica.jpg" alt="Vecchia cartolina della Pensione Slaghenaufi a Lavarone" style="margin-bottom:14px" loading="lazy">
+   <p>All'inizio del Novecento la posizione di frontiera fece sì che il territorio venisse trasformato dal genio militare austriaco in una piazzaforte circondata da fortezze: Forte Belvedere Gschwent, Forte Campo Luserna, Forte Verle, Forte Vezzena, collegate a quelle di Folgaria. Forte Belvedere, perfettamente conservato, oggi è il museo della Prima guerra mondiale.</p>
+   <p>All'entrata in guerra dell'Italia la popolazione venne concentrata a Gionghi, Bertoldi e Slaghenaufi. Il 31 maggio 1915 fu ordinata l'evacuazione: i profughi furono portati ad Altschwendt e poi a Braunau am Inn, in Alta Austria, e rientrarono solo il 17 dicembre 1918. La guerra danneggiò pesantemente i villaggi e gli antichi masi dell'altopiano.</p>
+  </article>
+  <article><h3>D'estate</h3>
+   <p>Lungo la linea dei forti della Grande Guerra ci sono itinerari di trekking e mountain bike, con percorsi attrezzati come il Fortezze Bike Tour e i 100 Km dei Forti. Il Nordic Walking Park conta 17 percorsi di varia difficoltà.</p>
+   <p>Ai Bertoldi c'è un bike park per il downhill con tre piste, azzurra, rossa e nera, servito dall'impianto di risalita del monte Tablàt.</p>
+  </article>
+  <article><h3>D'inverno</h3>
+   <p>Lo Ski Center Lavarone va da Lavarone all'Alpe di Vezzena e ha il suo accesso principale ai Bertoldi: 27 piste, uno snow park di circa un chilometro servito dalla seggiovia Sonneck, una pista per slittini e una per gommoni.</p>
+   <p>Per lo sci di fondo c'è il Centro Fondo Millegrobbe, collegato con Campolongo: 18 km di piste facili da Passo Vezzena e 21 km più impegnativi da Malga Millegrobbe, oltre a due percorsi di 4 e 8 km per ciaspole e nordic walking.</p>
+  </article>
+ </div>
+</div></section>
+
+<style>
+.cont{background:var(--abete);color:#E7EEE9}
+.cont h2{color:#fff}
+.cont .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.recapiti{display:grid;gap:14px;margin-top:22px}
+.recapiti span{display:block;font-size:14px;color:#AFC3B8}
+.recapiti a,.recapiti b{font:700 21px/1.3 Archivo,Arial,sans-serif;text-decoration:none;overflow-wrap:anywhere;color:#fff}
+.recapiti a:hover{text-decoration:underline}
+form{background:var(--carta);color:var(--ink);padding:clamp(20px,3vw,32px);border-radius:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+label.tutta{grid-column:1/-1}
+input,select,textarea{font:16px 'Source Sans 3',Arial,sans-serif;padding:10px 12px;border:1px solid light-dark(#C9C2B4,#3B5047);border-radius:6px;background:var(--neve);color:var(--ink);min-height:44px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.nota{grid-column:1/-1;font-size:14px;color:var(--soft);margin:0}
+@media (max-width:760px){.cont .wrap{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cont" id="contatti"><div class="wrap">
+ <div>
+  <h2>Verifica disponibilità</h2>
+  <p style="margin-top:16px">Per prenotazioni, per ulteriori informazioni sulle case e sulla loro disponibilità, per richieste di preventivo puoi contattarci ai seguenti recapiti.</p>
+  <div class="recapiti">
+   <div><span>Telefono</span><a href="tel:+393357896680">335 789 6680</a></div>
+   <div><span>Telefono</span><a href="tel:+393355688616">335 568 8616</a></div>
+   <div><span>Email</span><a href="mailto:masoslaghenaufi@gmail.com">masoslaghenaufi@gmail.com</a></div>
+   <div><span>Indirizzo</span><b>Frazione Slaghenaufi, 38046 Lavarone (TN)</b></div>
+   <div><span>Facebook</span><b>Vacanze in affitto a Lavarone</b></div>
+  </div>
+ </div>
+ <form id="modulo">
+  <label>Nome e cognome<input id="f-nome" required autocomplete="name"></label>
+  <label>Telefono<input id="f-tel" type="tel" autocomplete="tel"></label>
+  <label>Tipo di affitto<select id="f-tipo"><option>Annuale</option><option>Stagionale</option><option>Mensile</option></select></label>
+  <label>Da quando<input id="f-da" type="date"></label>
+  <label>Casa<select id="f-casa"><option>Indifferente</option></select></label>
+  <label>Persone<input id="f-pers" type="number" min="1" max="12" value="2"></label>
+  <label class="tutta">Messaggio<textarea id="f-msg" placeholder="Durata, stagione, richieste particolari"></textarea></label>
+  <button class="btn rosso" type="submit">Prepara la richiesta</button>
+  <p class="nota" id="esito">Il pulsante apre il programma di posta con la mail già compilata. Se non si apre, scrivi a masoslaghenaufi@gmail.com.</p>
+ </form>
+</div></section>
+
+<style>
+footer{background:#152B22;color:#B9C9C0;font-size:14px}
+footer .wrap{padding:24px max(5vw,18px);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap">
+ <span>Maso Slaghenaufi di Silvano Furegon e Luciana Pierini</span>
+ <span>Frazione Slaghenaufi, 38046 Lavarone (TN)</span>
+</div></footer>
+
+<script>
+{
+const base=['Travi a vista','Caminetto','Lavatrice','Televisore','Ferro e asse da stiro','Stendibiancheria','Phon','Forno','Frigorifero con congelatore','Lavastoviglie','Aspirapolvere','Contatori autonomi (luce, gas, riscaldamento)','Riscaldamento autonomo con termostati in ogni stanza','Biancheria da cucina, letto e bagno su richiesta','Posto auto','Reti a doghe in legno','Materassi in lattice o ortopedici','Piumoni da letto','Bidoni per la raccolta differenziata'];
+const case_=[
+ {n:'Mansarda Tirolo',t:'Mansarda',g:[['tirolo-soggiorno','Soggiorno'],['tirolo-caminetto','Caminetto'],['tirolo-cucina','Cucina'],['tirolo-matrimoniale','Camera matrimoniale'],['tirolo-castello','Camera con letto a castello'],['tirolo-soppalco','Soppalco'],['tirolo-camera','Camera'],['tirolo-bagno','Bagno'],['tirolo-scala','Scala d\'ingresso'],['tirolo-armadio','Armadio dipinto']],cin:'IT022102C2QMTTE88V',
+  dati:[['7/9','posti letto con divano letto'],['3','camere più il soppalco'],['3','bagni con doccia']],
+  d:"L'abitazione è in posizione tranquilla e con ingresso indipendente. Composta da soggiorno con divano letto, due grandi abbaini e finestre che affacciano sull'aia verso il bosco e il cimitero di guerra, caminetto, cucina attrezzata; spaziosa camera da letto matrimoniale e camera con letto a castello e un terzo letto retrattile con grandi abbaini, bagno padronale con doccia e ulteriore bagno dotato di doccia idromassaggio. Nel soppalco un'altra camera matrimoniale e il terzo bagno con doccia. Ovunque travi a vista.",
+  info:[['Tipologia','La mansarda fa parte di una casa del vecchio maso con tre appartamenti'],['Accesso','Una sola rampa di scale, direttamente al piano dell\'ingresso'],['Composizione','2 camere matrimoniali, 1 camera con letto a castello e letto a scomparsa, 3 bagni con doccia (uno con idromassaggio), divani letto, ripostiglio']],
+  extra:['Soggiorno con arredamento su misura','Ampio ripostiglio','Giardino-prato']},
+ {n:'Mansarda Celeste',t:'Mansarda',g:[['celeste-soggiorno','Soggiorno'],['celeste-caminetto','Caminetto'],['celeste-cucina','Cucina'],['celeste-pranzo','Zona pranzo'],['celeste-camera','Camera'],['celeste-divano','Divano letto nel soppalco'],['celeste-bagno','Bagno'],['celeste-bagno2','Bagno'],['celeste-ingresso','Ingresso']],cin:'IT022102C22W5WVDKW',
+  dati:[['6','posti letto, 10/11 con divani letto e pouf'],['3','camere, una nel soppalco'],['2','bagni']],
+  d:"L'abitazione è in posizione tranquilla, composta da soggiorno, due grandi abbaini e finestre, caminetto, cucina attrezzata; spaziosa camera da letto matrimoniale e camera con letto a castello, bagno padronale con doccia. Nel soppalco un'altra camera matrimoniale, un divano letto matrimoniale e un secondo bagno. Ovunque travi a vista.",
+  info:[['Tipologia','La mansarda fa parte di una casa del vecchio maso con tre appartamenti'],['Accesso','Scala condominiale fino al secondo piano, poi scala interna all\'appartamento'],['Composizione','2 camere matrimoniali, 1 camera con letto a castello, bagno con doccia, 2 divani letto e pouf, ripostiglio']],
+  extra:['Soggiorno con arredamento su misura','Ampio ripostiglio','Giardino-prato','Deposito attrezzatura']},
+ {n:'Il Pontesel',t:'Casa unifamiliare',cin:'IT022102C2RBY4N3SK',
+  dati:[['6','posti letto con divano letto e pouf'],['2','camere'],['60 m²','calpestabili']],
+  d:"L'abitazione è in posizione tranquilla e con ingresso indipendente. Composta da soggiorno con divano letto, caminetto con ricercate ceramiche d'autore, 2 camere da letto con porta finestra che affaccia sull'aia verso il bosco e il cimitero di guerra, bagno con doccia, posto auto. Ovunque travi a vista.",
+  info:[['Accesso','Tre accessi: uno indipendente con una graziosa scaletta esterna, uno che dà sul prato posteriore e uno dalle scale condominiali, arredato con oggetti di uso contadino della tradizione trentina trovati sul posto, quadri, tegole e una vecchia finestra alle pareti'],['Composizione','1 camera matrimoniale, 1 camera singola, bagno con doccia, cantina-ripostiglio']],
+  extra:['Soggiorno con arredamento in rovere','Ampio ripostiglio-cantinetta','Giardino','Deposito attrezzatura']},
+ {n:'Il Plez',t:'Casa unifamiliare',cin:'IT022102C2PFATHB24',
+  dati:[['6','posti letto con divano letto e pouf'],['2','camere'],['60 m²','calpestabili']],
+  d:"La casa, recentemente ristrutturata, è molto confortevole e ben attrezzata. L'abitazione è in posizione tranquilla e con ingresso indipendente. Composta da soggiorno con divano letto, caminetto con ricercate ceramiche d'autore, 2 camere da letto con porta finestra che affaccia sull'aia verso il bosco e il cimitero di guerra, bagno con doccia, posto auto. Ovunque travi a vista.",
+  info:[['Accesso','Tre accessi: uno indipendente con una graziosa scaletta esterna, uno che dà sul prato posteriore e uno dalle scale condominiali, arredato con oggetti di uso contadino della tradizione trentina trovati sul posto, quadri, tegole e una vecchia finestra alle pareti'],['Composizione','1 camera matrimoniale, 1 camera singola, bagno con doccia, cantina-ripostiglio']],
+  extra:['Soggiorno con arredamento in rovere','Ampio ripostiglio-cantinetta','Giardino','Deposito attrezzatura']}
+];
+const gal=c=>`<div class="gal"><div class="sc">${c.g.map(([f,t],i)=>`<figure><img src="img/${f}.jpg" alt="${c.n}: ${t}" ${i?'loading="lazy"':''}><figcaption>${t}</figcaption></figure>`).join('')}</div><button class="prev" aria-label="Foto precedente">‹</button><button class="next" aria-label="Foto successiva">›</button><span class="n">1/${c.g.length}</span></div>`;
+document.getElementById('elenco').innerHTML=case_.map(c=>`<article class="casa">
+ ${c.g?gal(c):''}
+ <div class="corpo"><p class="tipo">${c.t}</p><h3>${c.n}</h3><p class="cin">CIN ${c.cin}</p>
+ <div class="dati">${c.dati.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('')}</div>
+ <p style="font-size:16px">${c.d}</p>
+ <details><summary>Tipologia, accesso e composizione</summary>${c.info.map(([k,v])=>`<p style="font-size:15px"><b>${k}.</b> ${v}</p>`).join('')}</details>
+ <details><summary>Servizi e dotazioni</summary><ul>${c.extra.concat(base).map(x=>`<li>${x}</li>`).join('')}</ul></details>
+ <a class="chiedi" href="#contatti" data-casa="${c.n}">Chiedi la disponibilità</a></div></article>`).join('');
+const sel=document.getElementById('f-casa');
+sel.innerHTML+=case_.map(c=>`<option>${c.n}</option>`).join('');
+document.getElementById('elenco').addEventListener('click',e=>{const b=e.target.closest('.gal button');if(b){const sc=b.parentNode.querySelector('.sc');sc.scrollBy({left:(b.classList.contains('next')?1:-1)*sc.clientWidth,behavior:'smooth'});return}const a=e.target.closest('[data-casa]');if(a)sel.value=a.dataset.casa});
+
+const barre=(id,lista,max,u,cls)=>document.getElementById(id).innerHTML=lista.map(([n,v,t])=>`<div class="riga"><span>${n}</span><div class="barra ${cls||''}"><i style="width:${Math.max(28,v/max*100)}%">${t||v+' '+u}</i></div></div>`).join('');
+document.querySelectorAll('.gal .sc').forEach(sc=>{const n=sc.parentNode.querySelector('.n'),tot=sc.children.length;sc.addEventListener('scroll',()=>{n.textContent=(Math.round(sc.scrollLeft/sc.clientWidth)+1)+'/'+tot},{passive:true});sc.tabIndex=0;sc.addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();sc.scrollBy({left:(e.key=='ArrowRight'?1:-1)*sc.clientWidth,behavior:'smooth'})}})});
+barre('servizi',[['Supermercato',500],['Ristorante pizzeria',500],['Pasticceria',500],['Fermata autobus',500],['Farmacia',1200],['Ambulatorio medico',1200]],1200,'m');
+barre('luoghi',[['Lavarone Ski',500,'a piedi'],['Cimitero di guerra',100],['Drago Vaia',2000],['Lago di Lavarone',2500],['Forte Belvedere',3500]],3500,'m');
+barre('citta',[['Folgaria',13],['Trento',35],['Vicenza',70],['Bolzano',90],['Padova',100],['Verona',110]],110,'km','lungo');
+document.getElementById('sport').innerHTML=['Mountain bike','Tennis','Nordic walking','Trekking','Orienteering','Arrampicata sportiva','Nuoto','Equitazione','Golf','Pattinaggio sul ghiaccio','Sci nordico','Sci alpino','Snowboard','Ciaspole','Slittino','Sleddog','Snow bike'].map(s=>`<span>${s}</span>`).join('');
+
+document.getElementById('modulo').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const it=s=>s?s.split('-').reverse().join('/'):'';
+ const casa=v('f-casa')==='Indifferente'?'una delle vostre case':'la casa '+v('f-casa');
+ const corpo=`Buongiorno,\nvorrei sapere se è disponibile ${casa} in affitto ${v('f-tipo').toLowerCase()}${v('f-da')?' a partire dal '+it(v('f-da')):''}, per ${v('f-pers')} persone.\n\n${v('f-msg')}\n\n${v('f-nome')}${v('f-tel')?'\nTel. '+v('f-tel'):''}`;
+ const url='mailto:masoslaghenaufi@gmail.com?subject='+encodeURIComponent('Richiesta disponibilità affitto '+v('f-tipo').toLowerCase())+'&body='+encodeURIComponent(corpo);
+ try{window.location.href=url}catch(err){}
+ document.getElementById('esito').textContent='Se il programma di posta non si è aperto, scrivi a masoslaghenaufi@gmail.com o chiama il 335 789 6680.';
+});
+}
+</script>
+</body>
+</html>
